@@ -1,6 +1,6 @@
 # Trilha de Aprendizagem: Versionamento de Código com Git e GitHub
 
-Esta trilha foi desenhada para levar o participante desde os conceitos mais básicos de versionamento de código até as práticas e padrões específicos utilizados na ZG, garantindo uma base sólida e alinhada com o fluxo de trabalho da equipe.
+Esta trilha foi desenhada para levar os conceitos mais básicos de versionamento de código até as práticas e padrões específicos utilizados na ZG, garantindo uma base sólida e alinhada com o fluxo de trabalho da equipe.
 
 ---
 
@@ -19,17 +19,3 @@ O objetivo deste nível é introduzir os conceitos fundamentais do Git e do GitH
 -   **Validação 1:** Ponto de checagem para avaliar o conhecimento adquirido no nível inicial.
 
 ---
-
-## Nível ZG: Versionamento de Código na ZG
-
-Após consolidar a base, este nível foca nos processos e padrões específicos adotados na ZG, como o versionamento semântico e o fluxo de trabalho Git Flow, essenciais para a organização e escalabilidade dos projetos.
-
--   **Revisão rápida:** Breve recapitulação dos comandos e conceitos mais importantes do nível anterior.
--   **Padrão de versionamento na ZG:** Apresentação das convenções e das boas práticas de versionamento de código seguidas internamente.
--   **Documentação do versionamento semântico (semver.org):** Estudo aprofundado da especificação *Semantic Versioning 2.0.0*, utilizada para definir versões de software de forma padronizada (ex: `MAJOR.MINOR.PATCH`).
--   **Commit semântico:** Aprendizado sobre como escrever mensagens de commit claras e padronizadas (ex: `feat:`, `fix:`, `docs:`), que facilitam a leitura do histórico e automatizam a geração de changelogs.
--   **Git Flow 1:** Introdução teórica ao Git Flow, um modelo de ramificação (branching model) robusto para gerenciar o desenvolvimento de funcionalidades, lançamentos e correções.
--   **Overview Git-Flow:** Visão geral e detalhada do fluxo de trabalho, explicando o propósito dos branches principais (`main`, `develop`) e de suporte (`feature`, `release`, `hotfix`).
--   **Git Flow mais fontes:** Links para artigos e documentações adicionais para aprofundar o conhecimento no Git Flow.
--   **ZG-Hero Project:** Projeto prático completo onde o participante aplicará todos os conceitos do Nível ZG, incluindo commit semântico e o ciclo completo do Git Flow.
--   **Validação 2:** Avaliação final para garantir que o participante está apto a utilizar o padrão de versionamento da ZG em projetos reais.
